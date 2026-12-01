@@ -9,6 +9,40 @@
   },
   "entries": [
     {
+      "id": "20261130-203535-8pzi",
+      "title": "Tamria Tee",
+      "commanders": [
+        "Tamria Tee"
+      ],
+      "guild": {
+        "id": "719B92A7-8668-E811-81A9-DC92C488388A",
+        "name": "Lag Is For Everyone",
+        "tag": "LIFE"
+      },
+      "dateStart": "2026-12-01T02:35:35.000Z",
+      "dateEnd": "2026-12-01T03:10:24.607Z",
+      "dateLabel": "11/30/2026, 8:35:35 PM - 11/30/2026, 9:10:24 PM",
+      "url": "https://kiranightx90gw2.github.io/KiraLogs/?report=20261130-203535-8pzi",
+      "publishedBy": "kiranightx90GW2",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 25,
+            "color": "#ffffff"
+          },
+          {
+            "name": "World vs World",
+            "value": 1,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 18,
+        "avgEnemySize": 67
+      }
+    },
+    {
       "id": "20261127-200848-4mzg",
       "title": "Kithrine Killz",
       "commanders": [
