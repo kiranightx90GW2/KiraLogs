@@ -5,9 +5,43 @@
   "glassSurfaces": false,
   "generator": {
     "app": "axibridge",
-    "version": "3.25.0"
+    "version": "3.31.0"
   },
   "entries": [
+    {
+      "id": "20261205-095847-fxpf",
+      "title": "R Ó N Î N",
+      "commanders": [
+        "R Ó N Î N"
+      ],
+      "guild": {
+        "id": "8F4FBBD0-E8BE-4CA2-80A4-9ADF1BF6071D",
+        "name": "Ken Sei",
+        "tag": "RYU"
+      },
+      "dateStart": "2026-12-05T15:58:47.000Z",
+      "dateEnd": "2026-12-05T16:35:01.890Z",
+      "dateLabel": "12/5/2026, 9:58:47 AM - 12/5/2026, 10:35:01 AM",
+      "url": "https://kiranightx90gw2.github.io/KiraLogs/?report=20261205-095847-fxpf",
+      "publishedBy": "kiranightx90GW2",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 29,
+            "color": "#ffffff"
+          },
+          {
+            "name": "World vs World",
+            "value": 8,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 23,
+        "avgEnemySize": 24
+      }
+    },
     {
       "id": "20261130-203535-8pzi",
       "title": "Tamria Tee",
