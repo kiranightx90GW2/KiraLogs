@@ -9,6 +9,40 @@
   },
   "entries": [
     {
+      "id": "20261209-170348-ffx4",
+      "title": "R Ó N Î N",
+      "commanders": [
+        "R Ó N Î N"
+      ],
+      "guild": {
+        "id": "378A1947-BBB4-EF11-8465-02315AB41281",
+        "name": "Quagganic Order Of The Sacred",
+        "tag": "YEET"
+      },
+      "dateStart": "2026-12-09T23:03:48.000Z",
+      "dateEnd": "2026-12-09T23:40:04.805Z",
+      "dateLabel": "12/9/2026, 5:03:48 PM - 12/9/2026, 5:40:04 PM",
+      "url": "https://kiranightx90gw2.github.io/KiraLogs/?report=20261209-170348-ffx4",
+      "publishedBy": "kiranightx90GW2",
+      "summary": {
+        "borderlandsPct": 0.13513513513513514,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 32,
+            "color": "#ffffff"
+          },
+          {
+            "name": "Red Borderlands",
+            "value": 5,
+            "color": "#ef4444"
+          }
+        ],
+        "avgSquadSize": 17,
+        "avgEnemySize": 16
+      }
+    },
+    {
       "id": "20261208-172819-5w97",
       "title": "R Ó N Î N",
       "commanders": [
