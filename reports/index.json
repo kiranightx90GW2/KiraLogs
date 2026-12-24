@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261223-195041-gnkd",
+      "title": "Genmcgirther",
+      "commanders": [
+        "Genmcgirther"
+      ],
+      "guild": {
+        "id": "719B92A7-8668-E811-81A9-DC92C488388A",
+        "name": "Lag Is For Everyone",
+        "tag": "LIFE"
+      },
+      "dateStart": "2026-12-24T01:50:41.000Z",
+      "dateEnd": "2026-12-24T02:33:58.900Z",
+      "dateLabel": "12/23/2026, 7:50:41 PM - 12/23/2026, 8:33:58 PM",
+      "url": "https://kiranightx90gw2.github.io/KiraLogs/?report=20261223-195041-gnkd",
+      "publishedBy": "kiranightx90GW2",
+      "summary": {
+        "borderlandsPct": 1,
+        "mapSlices": [
+          {
+            "name": "Red Borderlands",
+            "value": 40,
+            "color": "#ef4444"
+          }
+        ],
+        "avgSquadSize": 23,
+        "avgEnemySize": 21
+      }
+    },
+    {
       "id": "20261222-172514-vglo",
       "title": "R Ó N Î N",
       "commanders": [
