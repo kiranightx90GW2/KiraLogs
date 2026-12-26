@@ -5,9 +5,43 @@
   "glassSurfaces": false,
   "generator": {
     "app": "axibridge",
-    "version": "3.35.0"
+    "version": "3.37.0"
   },
   "entries": [
+    {
+      "id": "20261225-172412-pp8z",
+      "title": "Hælga Jorgensdottir",
+      "commanders": [
+        "Hælga Jorgensdottir"
+      ],
+      "guild": {
+        "id": "378A1947-BBB4-EF11-8465-02315AB41281",
+        "name": "Quagganic Order Of The Sacred",
+        "tag": "YEET"
+      },
+      "dateStart": "2026-12-25T23:24:12.000Z",
+      "dateEnd": "2026-12-26T00:28:54.673Z",
+      "dateLabel": "12/25/2026, 5:24:12 PM - 12/25/2026, 6:28:54 PM",
+      "url": "https://kiranightx90gw2.github.io/KiraLogs/?report=20261225-172412-pp8z",
+      "publishedBy": "kiranightx90GW2",
+      "summary": {
+        "borderlandsPct": 0.45454545454545453,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 12,
+            "color": "#ffffff"
+          },
+          {
+            "name": "Blue Borderlands",
+            "value": 10,
+            "color": "#3b82f6"
+          }
+        ],
+        "avgSquadSize": 19,
+        "avgEnemySize": 10
+      }
+    },
     {
       "id": "20261223-195041-gnkd",
       "title": "Genmcgirther",
