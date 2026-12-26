@@ -9,6 +9,45 @@
   },
   "entries": [
     {
+      "id": "20261225-201527-qait",
+      "title": "Flora Killz",
+      "commanders": [
+        "Flora Killz"
+      ],
+      "guild": {
+        "id": "6552E6F6-AB08-4FD3-8B0F-F5EF72EA5B10",
+        "name": "Bloodsealer Forgers",
+        "tag": "BF"
+      },
+      "dateStart": "2026-12-26T02:15:27.000Z",
+      "dateEnd": "2026-12-26T03:07:50.942Z",
+      "dateLabel": "12/25/2026, 8:15:27 PM - 12/25/2026, 9:07:50 PM",
+      "url": "https://kiranightx90gw2.github.io/KiraLogs/?report=20261225-201527-qait",
+      "publishedBy": "kiranightx90GW2",
+      "summary": {
+        "borderlandsPct": 1,
+        "mapSlices": [
+          {
+            "name": "Blue Borderlands",
+            "value": 12,
+            "color": "#3b82f6"
+          },
+          {
+            "name": "Green Borderlands",
+            "value": 5,
+            "color": "#22c55e"
+          },
+          {
+            "name": "Red Borderlands",
+            "value": 4,
+            "color": "#ef4444"
+          }
+        ],
+        "avgSquadSize": 11,
+        "avgEnemySize": 11
+      }
+    },
+    {
       "id": "20261225-172412-pp8z",
       "title": "Hælga Jorgensdottir",
       "commanders": [
