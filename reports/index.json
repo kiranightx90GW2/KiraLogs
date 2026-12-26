@@ -9,6 +9,40 @@
   },
   "entries": [
     {
+      "id": "20261226-100822-ro22",
+      "title": "R Ó N Î N",
+      "commanders": [
+        "R Ó N Î N"
+      ],
+      "guild": {
+        "id": "378A1947-BBB4-EF11-8465-02315AB41281",
+        "name": "Quagganic Order Of The Sacred",
+        "tag": "YEET"
+      },
+      "dateStart": "2026-12-26T16:08:22.000Z",
+      "dateEnd": "2026-12-26T17:01:34.163Z",
+      "dateLabel": "12/26/2026, 10:08:22 AM - 12/26/2026, 11:01:34 AM",
+      "url": "https://kiranightx90gw2.github.io/KiraLogs/?report=20261226-100822-ro22",
+      "publishedBy": "kiranightx90GW2",
+      "summary": {
+        "borderlandsPct": 0.38461538461538464,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 24,
+            "color": "#ffffff"
+          },
+          {
+            "name": "Green Borderlands",
+            "value": 15,
+            "color": "#22c55e"
+          }
+        ],
+        "avgSquadSize": 20,
+        "avgEnemySize": 9
+      }
+    },
+    {
       "id": "20261225-201527-qait",
       "title": "Flora Killz",
       "commanders": [
