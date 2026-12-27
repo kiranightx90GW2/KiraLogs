@@ -9,6 +9,45 @@
   },
   "entries": [
     {
+      "id": "20261227-100616-3yaq",
+      "title": "R Ó N Î N",
+      "commanders": [
+        "R Ó N Î N"
+      ],
+      "guild": {
+        "id": "378A1947-BBB4-EF11-8465-02315AB41281",
+        "name": "Quagganic Order Of The Sacred",
+        "tag": "YEET"
+      },
+      "dateStart": "2026-12-27T16:06:16.000Z",
+      "dateEnd": "2026-12-27T17:57:27.573Z",
+      "dateLabel": "12/27/2026, 10:06:16 AM - 12/27/2026, 11:57:27 AM",
+      "url": "https://kiranightx90gw2.github.io/KiraLogs/?report=20261227-100616-3yaq",
+      "publishedBy": "kiranightx90GW2",
+      "summary": {
+        "borderlandsPct": 0.3181818181818182,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 15,
+            "color": "#ffffff"
+          },
+          {
+            "name": "Green Borderlands",
+            "value": 5,
+            "color": "#22c55e"
+          },
+          {
+            "name": "Red Borderlands",
+            "value": 2,
+            "color": "#ef4444"
+          }
+        ],
+        "avgSquadSize": 26,
+        "avgEnemySize": 13
+      }
+    },
+    {
       "id": "20261226-195833-vbz6",
       "title": "Genmcgirther",
       "commanders": [
