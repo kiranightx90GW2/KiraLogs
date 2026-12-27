@@ -9,6 +9,40 @@
   },
   "entries": [
     {
+      "id": "20261226-195833-vbz6",
+      "title": "Genmcgirther",
+      "commanders": [
+        "Genmcgirther"
+      ],
+      "guild": {
+        "id": "BCB8FC89-F0B8-F111-BB23-1221ED2FB4CF",
+        "name": "Generals Elite Nobodies",
+        "tag": "GEN"
+      },
+      "dateStart": "2026-12-27T01:58:33.000Z",
+      "dateEnd": "2026-12-27T02:54:06.404Z",
+      "dateLabel": "12/26/2026, 7:58:33 PM - 12/26/2026, 8:54:06 PM",
+      "url": "https://kiranightx90gw2.github.io/KiraLogs/?report=20261226-195833-vbz6",
+      "publishedBy": "kiranightx90GW2",
+      "summary": {
+        "borderlandsPct": 1,
+        "mapSlices": [
+          {
+            "name": "Green Borderlands",
+            "value": 16,
+            "color": "#22c55e"
+          },
+          {
+            "name": "Red Borderlands",
+            "value": 14,
+            "color": "#ef4444"
+          }
+        ],
+        "avgSquadSize": 22,
+        "avgEnemySize": 25
+      }
+    },
+    {
       "id": "20261226-100822-ro22",
       "title": "R Ó N Î N",
       "commanders": [
