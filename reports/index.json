@@ -5,9 +5,43 @@
   "glassSurfaces": false,
   "generator": {
     "app": "axibridge",
-    "version": "3.37.0"
+    "version": "3.37.1"
   },
   "entries": [
+    {
+      "id": "20261230-200319-63ly",
+      "title": "Genmcgirther",
+      "commanders": [
+        "Genmcgirther"
+      ],
+      "guild": {
+        "id": "719B92A7-8668-E811-81A9-DC92C488388A",
+        "name": "Lag Is For Everyone",
+        "tag": "LIFE"
+      },
+      "dateStart": "2026-12-31T02:03:19.000Z",
+      "dateEnd": "2026-12-31T02:46:05.835Z",
+      "dateLabel": "12/30/2026, 8:03:19 PM - 12/30/2026, 8:46:05 PM",
+      "url": "https://kiranightx90gw2.github.io/KiraLogs/?report=20261230-200319-63ly",
+      "publishedBy": "kiranightx90GW2",
+      "summary": {
+        "borderlandsPct": 0.14705882352941177,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 29,
+            "color": "#ffffff"
+          },
+          {
+            "name": "Green Borderlands",
+            "value": 5,
+            "color": "#22c55e"
+          }
+        ],
+        "avgSquadSize": 22,
+        "avgEnemySize": 25
+      }
+    },
     {
       "id": "20261229-170948-7jx0",
       "title": "R Ó N Î N",
