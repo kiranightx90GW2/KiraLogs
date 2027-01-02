@@ -9,6 +9,40 @@
   },
   "entries": [
     {
+      "id": "20270101-170133-i7hi",
+      "title": "Hælga Jorgensdottir",
+      "commanders": [
+        "Hælga Jorgensdottir"
+      ],
+      "guild": {
+        "id": "378A1947-BBB4-EF11-8465-02315AB41281",
+        "name": "Quagganic Order Of The Sacred",
+        "tag": "YEET"
+      },
+      "dateStart": "2027-01-01T23:01:33.000Z",
+      "dateEnd": "2027-01-02T00:10:29.900Z",
+      "dateLabel": "1/1/2027, 5:01:33 PM - 1/1/2027, 6:10:29 PM",
+      "url": "https://kiranightx90gw2.github.io/KiraLogs/?report=20270101-170133-i7hi",
+      "publishedBy": "kiranightx90GW2",
+      "summary": {
+        "borderlandsPct": 0.2,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 8,
+            "color": "#ffffff"
+          },
+          {
+            "name": "Green Borderlands",
+            "value": 2,
+            "color": "#22c55e"
+          }
+        ],
+        "avgSquadSize": 21,
+        "avgEnemySize": 38
+      }
+    },
+    {
       "id": "20261231-171002-r6h8",
       "title": "R Ó N Î N",
       "commanders": [
